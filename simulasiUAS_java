@@ -1,0 +1,33 @@
+package dasarjava;
+import java.util.Scanner;
+public class simulasiUas_2 {
+    public static void main (String []args){
+        Scanner masuk = new Scanner (System.in);
+        String nama;
+        int gajihpokok, bonus;
+       System.out.println("--- SLIP GAJI ---");
+        System.out.print("Nama Karyawan : ");
+        nama = masuk.nextLine();
+        System.out.print("Gajih Pokok   :Rp.");
+        int gajihPokok = masuk.nextInt();
+        
+       if (gajihPokok >= 4000000) {
+            bonus = 500000;
+        } else {
+            bonus = 250000;
+        }
+
+        int totalGajih = gajihPokok + bonus;
+
+        System.out.println("\n--- SLIP GAJI ---");
+        System.out.println("Nama Karyawan : " + nama);
+        System.out.println("Gajih Pokok   : Rp." + gajihPokok);
+        System.out.println("Bonus         : Rp." + bonus);
+        System.out.println("Total Gaji    : Rp." + totalGajih);
+
+        
+    }
+
+     
+    
+}
